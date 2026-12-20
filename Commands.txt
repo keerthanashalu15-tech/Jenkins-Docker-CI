@@ -1,0 +1,6 @@
+docker run -d -p 5000:5000 --restart=always --name local-registry registry:2
+docker ps
+http://localhost:5000/v2/abh-app/tags/list
+docker rmi localhost:5000/abh-app:4
+docker pull localhost:5000/abh-app:4
+docker run --rm localhost:5000/abh-app:4
